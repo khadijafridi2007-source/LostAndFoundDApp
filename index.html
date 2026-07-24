@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost and Found DApp</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Heading -->
+    <h1>Lost and Found DApp</h1>
+
+    <hr>
+
+    <!-- Connect Wallet Section -->
+    <h2>Connect Wallet</h2>
+
+    <button id="connectWallet">
+        Connect Wallet
+    </button>
+
+    <hr>
+
+    <!-- Report Lost Item Section -->
+    <h2>Report Lost Item</h2>
+
+    <label>Item Name:</label><br>
+    <input type="text" id="itemName" placeholder="Enter Item Name">
+    <br><br>
+
+    <label>Description:</label><br>
+    <input type="text" id="description" placeholder="Enter Description">
+    <br><br>
+
+    <label>Location:</label><br>
+    <input type="text" id="location" placeholder="Enter Location">
+    <br><br>
+
+    <button id="reportButton">
+        Report Lost Item
+    </button>
+
+    <hr>
+
+    <!-- Get Item Details Section -->
+    <h2>Get Item Details</h2>
+
+    <label>Enter Item ID:</label><br>
+    <input type="number" id="itemID" placeholder="Enter Item ID">
+    <br><br>
+
+    <button id="getButton">
+        Get Item Details
+    </button>
+
+    <br><br>
+
+    <!-- Display Item Information -->
+    <div id="itemDetails">
+        <h3>Item Information</h3>
+
+        <p><strong>ID:</strong> <span id="displayID"></span></p>
+
+        <p><strong>Item Name:</strong> <span id="displayName"></span></p>
+
+        <p><strong>Description:</strong> <span id="displayDescription"></span></p>
+
+        <p><strong>Location:</strong> <span id="displayLocation"></span></p>
+
+        <p><strong>Owner Address:</strong> <span id="displayOwner"></span></p>
+
+        <p><strong>Found Status:</strong> <span id="displayStatus"></span></p>
+    </div>
+
+    <hr>
+
+    <!-- Mark Item As Found Section -->
+    <h2>Mark Item As Found</h2>
+
+    <label>Enter Item ID:</label><br>
+    <input type="number" id="foundID" placeholder="Enter Item ID">
+    <br><br>
+
+    <button id="foundButton">
+        Mark Item As Found
+    </button>
+
+    <hr>
+
+    <!-- Ethers.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+
+    <!-- JavaScript File -->
+    <script src="app.js"></script>
+
+</body>
+
+</html>
